@@ -1,0 +1,14 @@
+c:\Users\qzuzz\Desktop\student marksheet\bin\Debug\net9.0\student marksheet.exe
+c:\Users\qzuzz\Desktop\student marksheet\bin\Debug\net9.0\student marksheet.deps.json
+c:\Users\qzuzz\Desktop\student marksheet\bin\Debug\net9.0\student marksheet.runtimeconfig.json
+c:\Users\qzuzz\Desktop\student marksheet\bin\Debug\net9.0\student marksheet.dll
+c:\Users\qzuzz\Desktop\student marksheet\bin\Debug\net9.0\student marksheet.pdb
+c:\Users\qzuzz\Desktop\student marksheet\obj\Debug\net9.0\student marksheet.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\qzuzz\Desktop\student marksheet\obj\Debug\net9.0\student marksheet.AssemblyInfoInputs.cache
+c:\Users\qzuzz\Desktop\student marksheet\obj\Debug\net9.0\student marksheet.AssemblyInfo.cs
+c:\Users\qzuzz\Desktop\student marksheet\obj\Debug\net9.0\student marksheet.csproj.CoreCompileInputs.cache
+c:\Users\qzuzz\Desktop\student marksheet\obj\Debug\net9.0\student marksheet.dll
+c:\Users\qzuzz\Desktop\student marksheet\obj\Debug\net9.0\refint\student marksheet.dll
+c:\Users\qzuzz\Desktop\student marksheet\obj\Debug\net9.0\student marksheet.pdb
+c:\Users\qzuzz\Desktop\student marksheet\obj\Debug\net9.0\student marksheet.genruntimeconfig.cache
+c:\Users\qzuzz\Desktop\student marksheet\obj\Debug\net9.0\ref\student marksheet.dll
